@@ -1,0 +1,13 @@
+# Exemplo de código-fonte aceito pela Mini-Python
+nome = "Ana"
+idade = 20
+
+if idade >= 18:
+    print("Maior de idade:", nome)
+else:
+    print("Menor de idade:", nome)
+
+contador = 0
+while contador < 3:
+    print(contador)
+    contador = contador + 1
