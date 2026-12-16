@@ -1,6 +1,6 @@
 # Mini-Python — Analisador Léxico
 
-Projeto acadêmico da disciplina de Compiladores: desenvolvimento de um compilador para uma linguagem simplificada baseada em Python.
+Projeto acadêmico da parte de Compiladores: desenvolvimento de um compilador para uma linguagem simplificada baseada em Python.
 
 ## Entrega 2 — Analisador Léxico (Scanner)
 
