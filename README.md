@@ -20,18 +20,24 @@ O analisador léxico lê o código-fonte da Mini-Python e o transforma em uma se
 
 ```text
 Mini-Python/
-├── README.md
-├── requirements.txt
-├── src/
-│   ├── __init__.py
-│   ├── token.py
-│   └── lexer.py
-├── tests/
-│   └── test_lexer.py
+│
+├── docs/
+│   └── Projeto Compiladores.pdf
+│
 ├── examples/
 │   └── exemplo.pymini
-└── docs/
-    └── GRAMATICA_MINI_PYTHON.md
+│
+├── src/
+│   ├── __init__.py
+│   ├── lexer.py
+│   └── token.py
+│
+├── tests/
+│   └── test_lexer.py
+│
+├── README.md
+│
+└── requirements.txt
 ```
 
 ### Como executar
